@@ -72,9 +72,7 @@ export const BentoGridItem = ({
             />
           )}
         </div>
-        <div
-          className={`absolute right-0 -bottom-5 ${id === 5 && "w-full opacity-80"} `}
-        >
+        <div className={`absolute right-0 -bottom-5`}>
           {spareImg && (
             <img
               src={spareImg}
@@ -106,7 +104,10 @@ export const BentoGridItem = ({
               {techStackGroups.map((group) => (
                 <div
                   key={group.title}
-                  className="rounded-2xl border border-white/[0.08] bg-[#10132E]/90 p-4"
+                  className={cn(
+                    "rounded-2xl border border-white/[0.08] bg-[#10132E]/90 p-4",
+                    group.title === "Data & Platforms" && "xl:col-span-2"
+                  )}
                 >
                   <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.25em] text-purple">
                     {group.title}
@@ -132,21 +133,6 @@ export const BentoGridItem = ({
                   </div>
                 </div>
               ))}
-              <div className="rounded-2xl border border-dashed border-purple/40 bg-black-100/70 p-4 xl:col-span-2">
-                <p className="text-sm font-semibold text-white mb-2">
-                  Additional tools
-                </p>
-                <div className="flex flex-wrap gap-2">
-                  {["Flyway", "Arcjet", "Claude", "Cursor"].map((item) => (
-                    <span
-                      key={item}
-                      className="rounded-full border border-white/[0.08] bg-[#10132E] px-3 py-2 text-xs text-white-100"
-                    >
-                      {item}
-                    </span>
-                  ))}
-                </div>
-              </div>
             </div>
           )}
           {id === 6 && (

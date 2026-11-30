@@ -41,28 +41,6 @@ export const gridItems = [
     spareImg: "",
   },
   {
-    id: 4,
-    title: "I care about clean architecture and strong engineering fundamentals",
-    description:
-      "",
-    className: "lg:col-span-2 md:col-span-3 md:row-span-2",
-    imgClassName: "",
-    titleClassName: "justify-start",
-    img: "/grid.svg",
-    spareImg: "/b4.svg",
-  },
-  {
-    id: 5,
-    title: "Education",
-    description:
-      "",
-    className: "md:col-span-3 md:row-span-2",
-    imgClassName: "absolute right-0 bottom-0 md:w-96 w-60",
-    titleClassName: "justify-center md:justify-start lg:justify-center",
-    img: "/b5.svg",
-    spareImg: "/grid.svg",
-  },
-  {
     id: 6,
     title: "Do you want to build something reliable together?",
     description:
@@ -72,6 +50,17 @@ export const gridItems = [
     titleClassName: "justify-center md:max-w-full max-w-60 text-center",
     img: "",
     spareImg: "",
+  },
+  {
+    id: 4,
+    title: "I care about clean architecture and strong engineering fundamentals",
+    description:
+      "",
+    className: "lg:col-span-2 md:col-span-3 md:row-span-2",
+    imgClassName: "",
+    titleClassName: "justify-start",
+    img: "/grid.svg",
+    spareImg: "/b4.svg",
   },
 ];
 export const techStackGroups = [
@@ -89,6 +78,14 @@ export const techStackGroups = [
       {
         name: "JavaScript",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
+      },
+      {
+        name: "Python",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
+      },
+      {
+        name: "TypeScript",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg",
       },
     ],
   },
@@ -156,6 +153,14 @@ export const techStackGroups = [
         name: "Grafana",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg",
       },
+      {
+        name: "Linux",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg",
+      },
+      {
+        name: "Helm",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/helm/helm-original.svg",
+      },
     ],
   },
   {
@@ -176,6 +181,10 @@ export const techStackGroups = [
       {
         name: "Cypress",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cypressio/cypressio-original.svg",
+      },
+      {
+        name: "Ruff",
+        icon: "",
       },
     ],
   },
@@ -224,24 +233,26 @@ export const techStackGroups = [
       },
     ],
   },
-  {
-    title: "Other tooling",
-    items: [
-      { name: "Flyway", icon: "" },
-      { name: "Arcjet", icon: "" },
-      { name: "Claude", icon: "" },
-      { name: "Cursor", icon: "" },
-    ],
-  },
 ] as const;
 export const projects = [
   {
     id: 1,
     title: "Enterprise Microservices Deployment & Automation Pipeline on Oracle",
-    des: "Deployed a microservices architecture web application into OCI compute instances using IaC best practices, Nginx routing, RabbitMQ, Prometheus, Grafana, and Jenkins-driven automation.",
+    des: "Deployed a microservices architecture web application into OCI compute instances using IaC best practices, Nginx routing, RabbitMQ, Prometheus, Grafana, and automated ci and cd pipelines with jenkins and argocd.",
     img: "/automationpipeline.png",
-    iconLists: ["/dock.svg", "/git.svg", "/ts.svg", "/three.svg", "/fm.svg"],
-    link: "http://141.147.71.111:30080/",
+    iconLists: [
+      "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/argocd/argocd-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/helm/helm-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
+    ],
+    link: "http://nandul-devops-demo.duckdns.org:30080/",
     linkLabel: "Live Demo",
   },
   {
@@ -250,7 +261,7 @@ export const projects = [
     des: "Built a secure vehicle management backend with Next.js App Router, NextAuth RBAC, Prisma migrations, Jest/Supertest testing, and a later migration to a k3s cluster on OCI.",
     img: "/smartauto.png",
     iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/re.svg", "/fm.svg"],
-    link: "https://github.com/nandul2424",
+    link: "https://github.com/G12CSC/Smart-Auto-Hub",
     linkLabel: "GitHub",
   },
   {
@@ -259,7 +270,7 @@ export const projects = [
     des: "Built full-stack CRUD functionality for products, users, and orders, and containerized the application with Docker Compose for local development.",
     img: "/p3.svg",
     iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/git.svg", "/link.svg"],
-    link: "https://github.com/nandul2424",
+    link: "https://github.com/nandul2424/mern-OnlineStore",
     linkLabel: "GitHub",
   },
   {
@@ -268,7 +279,7 @@ export const projects = [
     des: "A backend API for managing, tracking, approving, and cancelling subscriptions with JWT auth, CRUD flows, and Arcjet rate limiting.",
     img: "/p4.svg",
     iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/git.svg", "/c.svg"],
-    link: "https://github.com/nandul2424",
+    link: "https://github.com/nandul2424/Subscription_API-With_MERN_STACK",
     linkLabel: "GitHub",
   },
 ];
@@ -301,27 +312,38 @@ export const certifications = [
 export const coreSkills = [
   {
     id: 1,
+    emoji: "🧩",
     title: "Object-Oriented Programming",
     detail:
       "I prefer modular, reusable code with clear separation of concerns and maintainable abstractions.",
   },
   {
     id: 2,
+    emoji: "✅",
     title: "Test-Driven Development",
     detail:
       "I write and maintain unit and integration tests early so features remain reliable and safe to evolve.",
   },
   {
     id: 3,
-    title: "Data Structures",
+    emoji: "🏗️",
+    title: "Infrastructure as Code & Reliability",
     detail:
-      "I think about performance and structure selection when designing backend services and APIs.",
+      "I provision infrastructure from scratch with Terraform and harden it for reliability with enforced CPU/memory limits and liveness/readiness probes for zero-downtime workloads.",
   },
   {
     id: 4,
-    title: "Design Patterns",
+    emoji: "🔁",
+    title: "Isolated & Automated CI/CD Pipelines",
     detail:
-      "I use proven patterns to keep systems extensible, readable, and ready for change.",
+      "I build automated CI and GitOps-driven CD pipelines, keeping application source code and deployment configuration in separate repositories for clean, auditable delivery.",
+  },
+  {
+    id: 5,
+    emoji: "📊",
+    title: "Monitoring & Alerting",
+    detail:
+      "I monitor application and infrastructure metrics end-to-end, and configure automated Alertmanager rules to send email notifications the moment something goes down.",
   },
 ];
 

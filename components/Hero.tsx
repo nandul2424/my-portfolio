@@ -24,7 +24,7 @@ const Hero = () => {
         <div className="w-full max-w-[89vw] lg:max-w-[80vw] flex flex-col lg:flex-row items-center gap-10">
           <div className="flex-1 flex flex-col items-center lg:items-start text-center lg:text-left">
             <p className="uppercase tracking-[0.35em] text-xs text-blue-100 max-w-96 mb-4">
-              Software Engineer / DevOps / Infrastructure Engineer
+              Software Engineer / DevOps / Site Reliability Engineer
             </p>
             <TextGenerateEffect
               words="Building reliable software, cloud workflows, and production-ready systems"

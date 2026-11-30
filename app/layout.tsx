@@ -7,7 +7,7 @@ import { ThemeProvider } from "./provider";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Nandul Lokitha | Software Engineer / DevOps / Infrastructure Engineer",
+  title: "Nandul Lokitha | Software Engineer / DevOps / Site Reliability Engineer",
   description:
     "Portfolio of Nandul Lokitha, showcasing backend engineering, DevOps, cloud infrastructure, and production-ready projects.",
 };

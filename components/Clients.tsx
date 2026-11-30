@@ -9,14 +9,14 @@ const Clients = () => {
         Certifications, engineering principles, and academic background that
         support how I build software and delivery pipelines.
       </p>
-      <div className="mt-12 grid gap-8 lg:grid-cols-2">
-        <div className="rounded-3xl border border-white/[0.08] bg-black-100/60 p-6 shadow-xl">
-          <h2 className="text-2xl font-bold text-white">Certifications</h2>
-          <div className="mt-6 grid gap-4 md:grid-cols-2">
+      <div className="mt-12 grid gap-8 lg:grid-cols-2 lg:items-stretch">
+        <div className="flex flex-col rounded-3xl border border-white/[0.08] bg-black-100/60 p-6 shadow-xl">
+          <h2 className="text-2xl font-bold text-white">🎓 Certifications</h2>
+          <div className="mt-6 flex flex-1 flex-col justify-between gap-4">
             {certifications.map((cert) => (
               <div
                 key={cert.id}
-                className="rounded-2xl border border-white/[0.08] bg-[#10132E] p-4"
+                className="flex flex-1 flex-col justify-center rounded-2xl border border-white/[0.08] bg-[#10132E] p-5"
               >
                 <p className="text-sm uppercase tracking-[0.2em] text-purple">
                   {cert.issuer}
@@ -29,15 +29,18 @@ const Clients = () => {
             ))}
           </div>
         </div>
-        <div className="rounded-3xl border border-white/[0.08] bg-black-100/60 p-6 shadow-xl">
-          <h2 className="text-2xl font-bold text-white">Core skills</h2>
-          <div className="mt-6 space-y-4">
+        <div className="flex flex-col rounded-3xl border border-white/[0.08] bg-black-100/60 p-6 shadow-xl">
+          <h2 className="text-2xl font-bold text-white">🛠️ Core skills</h2>
+          <div className="mt-6 flex flex-1 flex-col justify-between gap-4">
             {coreSkills.map((skill) => (
               <div
                 key={skill.id}
-                className="rounded-2xl border border-white/[0.08] bg-[#10132E] p-4"
+                className="flex flex-1 flex-col justify-center rounded-2xl border border-white/[0.08] bg-[#10132E] p-5"
               >
-                <h3 className="text-lg font-semibold text-white">{skill.title}</h3>
+                <h3 className="flex items-center gap-2 text-lg font-semibold text-white">
+                  <span aria-hidden="true">{skill.emoji}</span>
+                  <span>{skill.title}</span>
+                </h3>
                 <p className="mt-2 text-sm text-white-200">{skill.detail}</p>
               </div>
             ))}
@@ -45,7 +48,7 @@ const Clients = () => {
         </div>
       </div>
       <div className="mt-8 rounded-3xl border border-white/[0.08] bg-black-100/60 p-6 shadow-xl">
-        <h2 className="text-2xl font-bold text-white">Education</h2>
+        <h2 className="text-2xl font-bold text-white">📚 Education</h2>
         <div className="mt-6 grid gap-6 md:grid-cols-2">
           {education.map((item) => (
             <div
