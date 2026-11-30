@@ -64,11 +64,13 @@ const Hero = () => {
           <div className="flex-1 flex justify-center lg:justify-end w-full">
             <div className="relative w-full max-w-md rounded-3xl border border-white/[0.1] bg-black-100/70 p-3 shadow-2xl overflow-hidden">
               <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-500/20 via-transparent to-blue-500/20 blur-2xl" />
-              <img
-                src="Nandul_dp.jpg"
-                alt="Nandul Lokitha profile photo"
-                className="relative z-10 h-[420px] w-full rounded-2xl object-cover object-[center_20%] scale-100"
-              />
+              <div className="relative z-10 h-[420px] w-full rounded-2xl bg-black-200/40 flex items-center justify-center overflow-hidden">
+                <img
+                  src="Nandul_dp.jpg"
+                  alt="Nandul Lokitha profile photo"
+                  className="h-full w-full object-cover object-top scale-110"
+                />
+              </div>
               <div className="relative z-20 mt-4 flex items-center justify-between gap-3">
                 <h3 className="text-lg font-semibold text-white">
                   Nandul Lokitha

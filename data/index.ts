@@ -9,7 +9,7 @@ export const gridItems = [
   {
     id: 1,
     title:
-      "Software Engineer / DevOps / Infrastructure Engineer focused on building scalable systems",
+      "",
     description:
       "",
     className: "lg:col-span-3 md:col-span-6 md:row-span-4 lg:min-h-[60vh]",
@@ -239,16 +239,16 @@ export const projects = [
     id: 1,
     title: "Enterprise Microservices Deployment & Automation Pipeline on Oracle",
     des: "Deployed a microservices architecture web application into OCI compute instances using IaC best practices, Nginx routing, RabbitMQ, Prometheus, Grafana, and Jenkins-driven automation.",
-    img: "/p1.svg",
+    img: "/automationpipeline.png",
     iconLists: ["/dock.svg", "/git.svg", "/ts.svg", "/three.svg", "/fm.svg"],
-    link: "http://141.147.71",
+    link: "http://141.147.71.111:30080/",
     linkLabel: "Live Demo",
   },
   {
     id: 2,
     title: "Smart Auto Hub – Final Year Project",
     des: "Built a secure vehicle management backend with Next.js App Router, NextAuth RBAC, Prisma migrations, Jest/Supertest testing, and a later migration to a k3s cluster on OCI.",
-    img: "/p2.svg",
+    img: "/smartauto.png",
     iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/re.svg", "/fm.svg"],
     link: "https://github.com/nandul2424",
     linkLabel: "GitHub",
@@ -331,7 +331,7 @@ export const education = [
     title: "Bachelors of Computer Science",
     institution: "University of Ruhuna, Sri Lanka",
     period: "October 2023 - November 2026",
-    meta: "GPA 3.3",
+    meta: "GPA 3.4",
     points: [
       "Built a strong base in software development, algorithms, and problem solving.",
       "Worked on practical projects that improved backend, frontend, and teamwork skills.",
