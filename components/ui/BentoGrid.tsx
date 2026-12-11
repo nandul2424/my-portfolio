@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { IoCopyOutline } from "react-icons/io5";
+import { IoCopyOutline, IoDownloadOutline } from "react-icons/io5";
 import { techStackGroups } from "@/data";
 import { cn } from "@/lib/utils";
 import MagicButton from "../MagicButton";
@@ -49,6 +49,14 @@ export const BentoGridItem = ({
     const text = "nandulhissella@gmail.com";
     navigator.clipboard.writeText(text);
     setCopied(true);
+  };
+  const handleDownloadCV = () => {
+    const link = document.createElement("a");
+    link.href = "/Nandul_Hissella_CV.pdf";
+    link.download = "Nandul_Hissella_CV.pdf";
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
   };
   return (
     <div
@@ -99,6 +107,17 @@ export const BentoGridItem = ({
             {title}
           </div>
           {id === 2 && <GridGlobe />}
+          {id === 5 && (
+            <div className="mt-5">
+              <MagicButton
+                title="Download my CV"
+                icon={<IoDownloadOutline />}
+                position="left"
+                handleClick={handleDownloadCV}
+                otherClasses="!bg-[#161A31]"
+              />
+            </div>
+          )}
           {id === 3 && (
             <div className="relative z-10 mt-5 grid grid-cols-1 gap-4 xl:grid-cols-2">
               {techStackGroups.map((group) => (

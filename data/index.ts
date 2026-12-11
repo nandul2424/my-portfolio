@@ -30,6 +30,16 @@ export const gridItems = [
     spareImg: "",
   },
   {
+    id: 5,
+    title: "Want to see my full resume?",
+    description: "",
+    className: "lg:col-span-2 md:col-span-3 md:row-span-2",
+    imgClassName: "",
+    titleClassName: "justify-start",
+    img: "",
+    spareImg: "",
+  },
+  {
     id: 3,
     title: "My tech stack",
     description:
