@@ -262,7 +262,7 @@ export const projects = [
       "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg",
       "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
     ],
-    link: "http://nandul-devops-demo1.duckdns.org:30080/",
+    link: "http://nandul-devops-project1.duckdns.org:30080/",
     linkLabel: "Live Demo",
   },
   {
